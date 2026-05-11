@@ -71,7 +71,7 @@ export default function WhyChoose() {
             — Неге SHYRAQ —
           </span>
           <h2 className="section-heading mb-4">
-            Бізді таңдаудың <span className="text-gradient">6 себебі</span>
+            Бізді таңдаудың <span className="text-gradient">5 себебі</span>
           </h2>
           <p className="section-subheading max-w-xl mx-auto">
             Жай ғана тур емес — өмірде бір рет кездесетін тәжірибе
