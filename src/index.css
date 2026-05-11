@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0e0b07;
+    color: #f5edd6;
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .section-heading {
+    @apply font-display text-4xl md:text-5xl lg:text-6xl text-sand font-semibold leading-tight;
+  }
+
+  .section-subheading {
+    @apply text-sand/60 text-lg md:text-xl font-light tracking-wide;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-sunset-orange text-white px-6 py-3 rounded-full
+           font-medium text-sm tracking-wide
+           hover:bg-sunset-warm transition-all duration-300
+           hover:shadow-[0_0_30px_rgba(196,98,45,0.5)]
+           active:scale-95;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 border border-sand/40 text-sand px-6 py-3 rounded-full
+           font-medium text-sm tracking-wide backdrop-blur-sm
+           hover:border-sand/80 hover:bg-sand/10 transition-all duration-300
+           active:scale-95;
+  }
+
+  .glass-card {
+    @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg, #f0c060, #c4622d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-noise {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.parallax-bg {
+  transform: translateZ(0);
+  will-change: transform;
+}
