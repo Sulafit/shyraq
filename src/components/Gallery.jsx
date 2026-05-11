@@ -51,7 +51,7 @@ const locations = [
     id: 'tungi',
     name: 'Түнгі қала',
     latin: 'Night City',
-    cover: '/assets/tungi-road.jpg',
+    cover: '/assets/tungi-guitar.jpg',
     count: 4,
     photos: [
       { src: '/assets/tungi-location.jpg', caption: 'Түнгі қала' },
